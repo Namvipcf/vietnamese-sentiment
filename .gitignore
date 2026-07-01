@@ -2,9 +2,26 @@
 __pycache__/
 *.pyc
 *.pyo
-.env
+*.egg-info/
+dist/
+build/
+.eggs/
 venv/
 env/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+kaggle.json
+secrets.json
+credentials.json
+service-account*.json
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
@@ -18,3 +35,6 @@ desktop.ini
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
